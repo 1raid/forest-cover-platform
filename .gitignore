@@ -1,0 +1,28 @@
+# --- Model weights (hosted on the Hugging Face Hub, not in git) ---
+*.pth
+*.pt
+weights/
+02_Results_files/
+
+# --- Data & outputs ---
+*.tif
+*.tiff
+outputs/
+data/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
